@@ -1,0 +1,74 @@
+!SESSION 2025-10-14 21:03:23.176 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-14 21:03:31.485
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-10-14 21:03:51.984
+!MESSAGE Logback config file: C:\Users\user554\Desktop\backend\claims-view-backend\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-10-14 21:04:04.949
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\user554'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.160
+!MESSAGE Ignored property with key: null value: null
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.742
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.744
+!MESSAGE Could not send USER event 'Anonymous ID: 53243f67-e67d-4e8a-b1ef-0fd63b7e7fea': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.745
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.746
+!MESSAGE Could not send STARTUP event 'startup': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.747
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.748
+!MESSAGE Could not send USER event 'Anonymous ID: 53243f67-e67d-4e8a-b1ef-0fd63b7e7fea': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.752
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.754
+!MESSAGE Could not send ACTION event 'installed': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.757
+!MESSAGE Ignored property with key: null value: null
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.759
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.760
+!MESSAGE Could not send USER event 'Anonymous ID: 53243f67-e67d-4e8a-b1ef-0fd63b7e7fea': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.761
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.762
+!MESSAGE Could not send STARTUP event 'startup': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.763
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.764
+!MESSAGE Could not send USER event 'Anonymous ID: 53243f67-e67d-4e8a-b1ef-0fd63b7e7fea': no analytics instance present.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.765
+!MESSAGE Could not create Segment Analytics instance, missing writeKey.
+
+!ENTRY org.jboss.tools.usage 2 0 2025-10-14 21:04:07.766
+!MESSAGE Could not send ACTION event 'showOnStartup': no analytics instance present.
